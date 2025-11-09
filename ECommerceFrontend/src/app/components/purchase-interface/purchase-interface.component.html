@@ -1,0 +1,45 @@
+
+<div class="list-container">
+    <app-back-button [useMenuRedirect]="true"></app-back-button>
+    <section class="order-summary">
+        <h2 class="title">Order Summary</h2>
+        <hr>
+        <section class="products">
+            <ul class="cart-items">
+                <li *ngFor="let item of cartItems">
+                    {{ item.name }} - ${{ item.price }}
+                </li>
+            </ul>
+        </section>
+        <h1 class="small-title">Total: ${{ totalAmount }}</h1>
+    </section>
+    <section class="billing-info">
+        <h2 class="title">Billing Information</h2>
+        <hr>
+        <form (ngSubmit)="completePurchase()">
+            <div class="form-group">
+                <label for="paymentMethod">Payment Method</label>
+                <select class="comboBox" id="comboBox" name="paymentMethod" required [(ngModel)]="selectedPaymentMethod">
+                    <option value="" disabled>Select Payment Method</option>
+                    <optgroup label="Credit Cards">
+                        <option value="Visa">Visa</option>
+                        <option value="MasterCard">MasterCard</option>
+                    </optgroup>
+                    <optgroup label="Bank Debits">
+                        <option value="Santander">Banco Santander</option>
+                        <option value="Itau">Banco ITAU</option>
+                        <option value="BBVA">Banco BBVA</option>
+                    </optgroup>
+                    <option value="Paypal">Paypal</option>
+                    <option value="Paganza">Paganza</option>
+                </select>
+            </div>
+            <div *ngIf="error" class="error-message">{{ error }}</div>
+            <button class="green-button" type="submit">Complete Purchase</button>
+        </form>
+    </section>
+</div>
+
+
+
+

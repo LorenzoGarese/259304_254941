@@ -1,0 +1,49 @@
+
+.form-control {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.btn-primary {
+  background-color: #026c17;
+  color: #fff;
+  border: none;
+  padding: 14px 50px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+  display: block;
+  margin: 0 auto; 
+  margin-top:5%;
+}
+
+
+.btn-primary:hover {
+  background-color: #1eae53;
+}
+
+p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: #fff;
+  border: none;
+  padding: 14px 43px;
+  border-radius: 20px;
+  cursor: pointer;
+  text-align: center;
+  display: block;
+  margin: 0 auto; 
+  margin-top:5%;
+}
+
+.btn-secondary:hover {
+  background-color: #76af97;
+}

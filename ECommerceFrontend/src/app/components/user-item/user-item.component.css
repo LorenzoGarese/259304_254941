@@ -1,0 +1,27 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  margin: 0.25rem;
+  margin-right: 70px;
+  border: 0.25rem solid black;
+  border-radius: 2.188rem;
+  padding: 1.25rem;
+  width: 70%;
+  text-align: center;
+}
+
+.card-title,
+.content {
+  font-weight: bold;
+}
+
+.card:hover {
+  background-color: #c6d9de;
+  border-color: #A9C5A0;
+  cursor: pointer;
+}
+
+.green-button{
+  width: 100px;
+  margin-left: 15px;
+}

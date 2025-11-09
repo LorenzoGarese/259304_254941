@@ -1,0 +1,23 @@
+<div class="form-container">
+    <div class="row justify-content-center">
+      <app-back-button [useMenuRedirect]="true"></app-back-button>
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-header">Log in</div>
+          <div class="card-body">
+            <h2 class="welcome-message">Welcome to the ECommerce!</h2>
+            <form (submit)="login()">
+              <div class="form-group">
+                <label for="email">Email:</label>
+                <input class="login-register-input" type="text" id="email" name="email" class="form-control" [(ngModel)]="email" required="">
+              </div>
+              <button type="submit" class="btn btn-primary">Log in</button>
+            </form>
+            <div *ngIf="error" class="error-message">{{ error }}</div>
+            <p>Don't have an account?</p>
+            <button routerLink="/register" class="btn btn-secondary">Register</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>

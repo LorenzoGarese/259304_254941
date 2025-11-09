@@ -1,0 +1,48 @@
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+button[type="submit"] {
+  background-color: #026c17;
+  color: #fff;
+  border: none;
+  padding: 13px 43px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: block;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+button[type="submit"]:hover {
+  background-color: #48db72;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: #fff;
+  border: none;
+  padding: 13px 50px;
+  border-radius: 20px;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+}
+
+.btn-secondary:hover {
+  background-color: #8ba59a;
+}
+
+p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+

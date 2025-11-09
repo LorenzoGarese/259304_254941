@@ -1,0 +1,29 @@
+<div class="purchases-history-list">
+ <h1>Purchases History</h1> 
+ <app-back-button></app-back-button>
+<table class="users-table">
+  <thead>
+      <tr>
+          <th>id</th>
+          <th>Buyer</th>
+          <th>Applied Promotion</th>
+          <th>Date</th>
+      </tr>
+  </thead>
+  <tbody>
+      <ng-container *ngIf="purchases.length > 0; else noPurchases">
+          <tr *ngFor="let purchase of purchases">
+              <td>{{ purchase.id }}</td>
+              <td>{{ purchase.buyer.email }}</td> 
+              <td>{{ purchase.appliedPromotion }}</td>
+              <td>{{ purchase.purchaseDate }}</td>
+          </tr>
+      </ng-container>
+  </tbody>
+</table>
+
+<ng-template #noPurchases>
+  <p class="no-purchases-message">No registered purchases at the moment</p>
+</ng-template>  
+</div>
+ 

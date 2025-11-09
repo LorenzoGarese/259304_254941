@@ -1,0 +1,27 @@
+
+<div class="list-container">
+    <app-back-button [useMenuRedirect]="true"></app-back-button>
+    <h1 class="title">Your Cart</h1>
+    <hr>
+    <main>
+      <section class="products">
+        <ul class="cart-items">
+          <li *ngFor="let item of cartItems">
+            {{ item.name }} - ${{ item.price}}
+          </li>
+        </ul>
+      </section>
+      <section class="cart">
+        <div class="cart-total">
+          <h1 class="small-title">Total: ${{ totalAmount}}</h1>
+        </div>
+      </section>
+    </main>
+    <button class="green-button" (click)="navigatePurchaseInterface()">Checkout</button>
+    <button class="red-button" (click)="emptyCart()">Empty Cart</button>
+  </div>
+  
+
+
+
+

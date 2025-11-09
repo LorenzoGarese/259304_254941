@@ -1,0 +1,77 @@
+
+.button-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.login-button {
+  background-color: #b3ab18;
+  color: #fff;
+  border: none;
+  padding: 10px 13px;
+  border-radius: 70px;
+  cursor: pointer;
+  margin-right: 30px;
+  transition: background-color 0.3s;
+}
+
+.red-button {
+  margin-right: 20px;
+}
+
+.black-button {
+  background-color: #070700;
+  color: #fff;
+  border: none;
+  padding: 10px 13px;
+  border-radius: 70px;
+  cursor: pointer;
+  margin-right: 30px;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover{
+  background-color: #d8cf1b;
+}
+
+
+.filter-input {
+  width: 20%;
+  padding: 10px ;
+  border: 1px solid #cccccc00;
+  border-radius: 5px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+
+
+}
+
+.filter {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.product-item {
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.no-products-message {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 90px;
+  margin-right: 630px;
+}

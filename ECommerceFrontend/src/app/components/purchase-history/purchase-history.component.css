@@ -1,0 +1,27 @@
+.purchases-history-list {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  padding: 20px;
+  background: linear-gradient(to bottom, #2980b9, #6dd5fa);
+}
+
+.users-table {
+  width: 60%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  margin-left:300px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+  background: white;
+}
+
+
+th {
+  background-color: #dcdcdc;
+}

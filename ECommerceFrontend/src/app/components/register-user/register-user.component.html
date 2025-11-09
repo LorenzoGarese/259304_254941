@@ -1,0 +1,31 @@
+<div class="form-container">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <app-back-button [useMenuRedirect]="true" class="back-button"></app-back-button>
+      <div class="card">
+        <div class="card-header">Add New User</div>
+        <form (ngSubmit)="onSubmit()">
+          <div>
+            <label for="email">Email:</label>
+            <input class="login-register-input" type="email" id="email" name="email" [(ngModel)]="email" required="">
+          </div>
+          <div>
+            <label for="address">Address:</label>
+            <input class="login-register-input" type="text" id="address" name="address" [(ngModel)]="address" required="">
+          </div>
+          <div>
+            <label for="roles">Roles:</label>
+              <select class="comboBox" name="comboBox-roles" [(ngModel)]="selectedRole" required="">
+              <option [value]="role" *ngFor="let role of roles">{{role}}</option>
+              </select>
+          </div>
+          <button type="submit">Register</button>
+          <div></div>
+          <p>I'm already registered</p>
+          <button routerLink="/login" class="btn btn-secondary">Login</button>
+          <div *ngIf="error" class="error-message">{{ error }}</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<div *ngIf="product" class="product-details-container">
+  <h1>Product Details</h1>
+  <app-back-button></app-back-button>
+  <div class="product-details">
+    <h2>{{ product.name }}</h2>
+    <p>Price: ${{ product.price }}</p>
+    <p>Description: {{ product.description }}</p>
+    <p>Brand: {{ product.brand.name }}</p>
+    <p>Category: {{ product.category.name }}</p>
+    <button class="green-button" (click)="addProductToCart(product)">Add to Cart</button>
+  </div>
+</div>
+
+<div *ngIf="!product" class="product-details-container">
+  <div class="product-details">
+    <p>No product details available.</p>
+  </div>
+</div>

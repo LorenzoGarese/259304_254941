@@ -1,0 +1,143 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #2980b9, #6dd5fa);
+  }
+  
+  
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  nav li {
+    display: inline;
+    margin: 0 20px;
+  }
+  
+  .list-container {
+    padding: 20px;
+    background: linear-gradient(to bottom, #2980b9, #6dd5fa);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    margin: 20px;
+    color: #333; 
+  }
+  
+  .checkout-button {
+    background-color: #08480b;
+    color: #fff;
+    border: none;
+    padding: 10px 13px;
+    border-radius: 70px;
+    cursor: pointer;
+    margin-right: 30px;
+    transition: background-color 0.3s;
+  }
+  
+  .checkout-button:hover{
+    background-color: #64de7c;
+  }
+  
+  .navButton {
+    background-color: #0a4064;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-top: 5px;
+  }
+  
+  .card-header {
+    background-color: #063a5d;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .welcome-message {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    margin-top: 20px;
+  }
+  
+  .form-group {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  label {
+    font-weight: 500;
+  }
+  
+  .form-control {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 5px;
+  }
+  
+  .btn-primary {
+    background-color: #026c17;
+    color: #fff;
+    border: none;
+    padding: 14px 50px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 5%;
+  }
+  
+  .btn-primary:hover {
+    background-color: #1eae53;
+  }
+  
+  p {
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+  .error-message {
+    color: #f00;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+    border: none;
+    padding: 14px 43px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    margin-top: 5%;
+  }
+  
+  .btn-secondary:hover {
+    background-color: #76af97;
+  }

@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.red-button {
+  margin-left: 10px
+}
+
+.green-button {
+  margin-right: 470px
+}
+.dark-blue-button {
+  margin-left: 10px
+}
+
+.purchases-history-button {
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    padding: 10px 13px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+
+.users-list-container {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to bottom, #2980b9, #6dd5fa);
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-weight: bold;
+  font-style: italic;
+  border-color:black;
+}
+
+h3 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.users-table {
+  width: 60%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  margin-left:300px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+  background: white;
+}
+
+
+th {
+  background-color: #dcdcdc;
+}
+
+
+
+.confirmation-dialog {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.confirmation-dialog-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+
+.container {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+}
+
+.edit-popup {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+
+.error-message {
+  color: #dc3545;
+  margin-top: 10px;
+}

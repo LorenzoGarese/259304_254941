@@ -1,0 +1,38 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+<div class="list-container">
+  <div class="button-wrapper">
+    <h1 class="title">ECommerce</h1>
+    <div class="article-header">
+
+      <button class="login-button" (click)="navigateToUserLogin()">Login</button>
+      <button class="green-button" (click)="navigateUserCart()"><i class="fa fa-shopping-cart"></i></button>
+      <button routerLink="/user" class="dark-blue-button" [disabled]="isButtonDisabled"><i class="fa fa-user"></i></button>  
+      <button routerLink="/administration-module" class="black-button" [disabled]="isButtonDisabled" *ngIf="isAdmin"><i class="fa fa-cogs"></i></button>  
+      <button class="red-button" (click)="logout()"><i class="fas fa-sign-out-alt"></i></button>
+      <button class="teal-button" (click)="navigateToPromotionList()" ><i class="fas fa-tags"></i></button>
+    </div>
+  </div>
+  <hr>
+  <div class="button-wrapper">
+    <h1 class="title">Products</h1>
+</div>
+  <div class="product-header">
+    <input class="filter-input" [(ngModel)]="filterValue" placeholder="Filter by" />
+  </div>
+  <p class="filter" *ngIf="filterValue">
+    Products filtered by <b>{{filterValue}}</b>
+  </p>
+  <div class="list" *ngIf="products && (products | productFilter: filterValue).length > 0; else elseBlock">
+    <app-item-product
+        *ngFor="let product of products | productFilter: filterValue"
+        [product]="product"
+      >
+    </app-item-product>
+  </div>
+  <ng-template #elseBlock>
+    <p class="no-products-message">No products at the moment</p>
+  </ng-template>
+</div>
+
+
+

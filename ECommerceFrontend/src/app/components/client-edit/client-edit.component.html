@@ -1,0 +1,35 @@
+<div class="user-container">
+  <app-back-button></app-back-button>
+  <h1>Client Profile</h1> 
+  <div class="user-profile-info">
+    <div><span class="label">Email:</span> {{ user?.email }}</div>
+    <div><span class="label">Address: </span> {{ user?.address }}</div>
+    <div><span class="label">Role: </span> {{ user?.role }}</div>
+  </div>
+  <button class="dark-blue-button" (click)="showEditForm(user)">Edit</button>
+
+  <div class="edit-popup" *ngIf="showEditPopup">
+    <h2>Edit User</h2>
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" [(ngModel)]="userToUpdate.email" />
+    </div>
+    <div class="form-group">
+      <label for="address">Address:</label>
+      <input type="address" id="address" [(ngModel)]="userToUpdate.address" />
+    </div>
+    <div class="form-group">
+      <label for="role">Role:</label>
+      <select class="comboBox" id="comboBox" name="role" [(ngModel)]="userToUpdate.role">
+        <option value="Administrator">Administrator</option>
+        <option value="Client">Client</option>
+        <option value="Both">Both</option>
+      </select>
+    </div>    
+    <div class="form-actions">
+      <button class="green-button" (click)="updateUser()">Save</button>
+      <button class="red-button" (click)="cancelEdit()">Cancel</button>
+    </div>
+    <div *ngIf="error" class="error-message">{{ error }}</div>
+  </div>
+</div>
